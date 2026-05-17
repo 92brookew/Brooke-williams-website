@@ -1,0 +1,1355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brooke Williams — Lived Experience Speaker & Advocate</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1A1410;
+  --ink-soft: #2E2420;
+  --cream: #F7F1E8;
+  --warm: #FAF5EC;
+  --terracotta: #B85C38;
+  --terra-light: #D4795A;
+  --terra-pale: #F0D5C8;
+  --earth: #7A5230;
+  --bark: #5C3D22;
+  --sage: #6B8F71;
+  --sage-light: #9CB8A0;
+  --sage-pale: #D8EAD9;
+  --gold: #C8963C;
+  --gold-pale: #F0DEB0;
+  --sand: #D4B896;
+  --muted: #8C7B72;
+  --light-line: rgba(26,20,16,0.1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Outfit', sans-serif;
+  font-weight: 300;
+  overflow-x: hidden;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.2rem 2.5rem;
+  background: rgba(247,241,232,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--light-line);
+  transition: all 0.3s;
+}
+.nav-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.03em;
+}
+.nav-logo span { color: var(--terracotta); }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a {
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--terracotta); }
+.nav-cta {
+  font-size: 0.75rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--terracotta); text-decoration: none;
+  border: 1.5px solid var(--terracotta);
+  padding: 0.5rem 1.2rem; border-radius: 2px;
+  transition: all 0.2s;
+}
+.nav-cta:hover { background: var(--terracotta); color: white; }
+
+/* ── HERO ── */
+#hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  overflow: hidden;
+  padding-top: 70px;
+}
+
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 5rem 3rem 5rem 4rem;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-eyebrow {
+  display: flex; align-items: center; gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+.eyebrow-line {
+  width: 40px; height: 1.5px;
+  background: var(--terracotta);
+}
+.eyebrow-text {
+  font-size: 0.72rem; font-weight: 600;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.hero-h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3.5rem, 6vw, 5.5rem);
+  font-weight: 300;
+  line-height: 1.05;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+}
+.hero-h1 em {
+  font-style: italic;
+  color: var(--terracotta);
+  display: block;
+}
+
+.hero-sub {
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 420px;
+  margin: 1.8rem 0 2.5rem;
+}
+
+.hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--terracotta); color: white;
+  padding: 0.9rem 2rem; border-radius: 2px;
+  font-size: 0.8rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  text-decoration: none; border: 2px solid var(--terracotta);
+  transition: all 0.25s;
+}
+.btn-primary:hover { background: var(--bark); border-color: var(--bark); }
+.btn-outline {
+  color: var(--ink); padding: 0.9rem 2rem; border-radius: 2px;
+  font-size: 0.8rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  text-decoration: none; border: 1.5px solid var(--ink);
+  transition: all 0.25s;
+}
+.btn-outline:hover { background: var(--ink); color: var(--cream); }
+
+.hero-tags {
+  display: flex; gap: 0.6rem; flex-wrap: wrap;
+  margin-top: 3rem;
+}
+.hero-tag {
+  font-size: 0.68rem; font-weight: 500;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 0.35rem 0.9rem; border-radius: 2px;
+  background: var(--terra-pale); color: var(--earth);
+}
+
+.hero-right {
+  position: relative;
+  background: var(--ink);
+  overflow: hidden;
+}
+
+.hero-image-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse at 30% 40%, rgba(184,92,56,0.35) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 80%, rgba(107,143,113,0.2) 0%, transparent 50%),
+    radial-gradient(ellipse at 60% 10%, rgba(200,150,60,0.15) 0%, transparent 40%);
+  background-color: var(--ink);
+}
+
+.hero-portrait-placeholder {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 1rem;
+}
+.portrait-circle {
+  width: 180px; height: 180px; border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.15);
+  display: flex; align-items: center; justify-content: center;
+  position: relative;
+}
+.portrait-circle::before {
+  content: '';
+  position: absolute; inset: -12px;
+  border-radius: 50%;
+  border: 1px solid rgba(184,92,56,0.3);
+}
+.portrait-initials {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 4rem; font-weight: 300;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 0.05em;
+}
+.portrait-note {
+  font-size: 0.72rem; font-weight: 400;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+  text-align: center; max-width: 200px; line-height: 1.6;
+}
+
+.hero-quote {
+  position: absolute; bottom: 3rem; left: 3rem; right: 3rem;
+  border-left: 2px solid var(--terracotta);
+  padding-left: 1.2rem;
+}
+.hero-quote p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem; font-weight: 400; font-style: italic;
+  color: rgba(255,255,255,0.85); line-height: 1.5;
+}
+.hero-quote span {
+  display: block; margin-top: 0.5rem;
+  font-size: 0.7rem; font-weight: 500;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+}
+
+/* ── SECTION BASE ── */
+section { position: relative; }
+.section-inner { max-width: 1100px; margin: 0 auto; padding: 0 2.5rem; }
+
+.section-label {
+  display: flex; align-items: center; gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+.section-label .line { width: 30px; height: 1.5px; background: var(--terracotta); }
+.section-label span {
+  font-size: 0.68rem; font-weight: 600;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.section-h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--ink);
+}
+.section-h2 em { font-style: italic; color: var(--terracotta); }
+
+/* ── CREDIBILITY BAR ── */
+#credibility {
+  background: var(--ink);
+  padding: 1.8rem 0;
+  overflow: hidden;
+}
+.cred-scroll {
+  display: flex; gap: 4rem; align-items: center;
+  animation: scrollX 20s linear infinite;
+  white-space: nowrap;
+}
+@keyframes scrollX {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.cred-item {
+  font-size: 0.72rem; font-weight: 600;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  flex-shrink: 0;
+}
+.cred-dot {
+  width: 4px; height: 4px; border-radius: 50%;
+  background: var(--terracotta); flex-shrink: 0;
+}
+
+/* ── ABOUT ── */
+#about {
+  padding: 7rem 0;
+  background: var(--warm);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 6rem;
+  align-items: start;
+}
+
+.about-left { position: relative; }
+
+.about-image-frame {
+  aspect-ratio: 3/4;
+  background: var(--ink);
+  border-radius: 2px;
+  position: relative;
+  overflow: hidden;
+  max-width: 380px;
+}
+.about-image-inner {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse at 40% 30%, rgba(184,92,56,0.4) 0%, transparent 55%),
+    radial-gradient(ellipse at 70% 80%, rgba(107,143,113,0.25) 0%, transparent 50%);
+  background-color: var(--ink-soft);
+  display: flex; align-items: center; justify-content: center;
+}
+.about-img-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.8rem; font-style: italic;
+  color: rgba(255,255,255,0.3);
+  text-align: center; padding: 2rem;
+}
+
+.about-accent-box {
+  position: absolute;
+  bottom: -2rem; right: -2rem;
+  width: 140px;
+  background: var(--terracotta);
+  padding: 1.5rem;
+  border-radius: 2px;
+}
+.accent-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.8rem; font-weight: 600;
+  color: white; line-height: 1;
+}
+.accent-label {
+  font-size: 0.65rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: rgba(255,255,255,0.75); margin-top: 0.3rem;
+  line-height: 1.4;
+}
+
+.about-right { padding-top: 1rem; }
+
+.about-pull-quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem; font-weight: 300; font-style: italic;
+  color: var(--terracotta);
+  line-height: 1.4;
+  border-left: 2px solid var(--terracotta);
+  padding-left: 1.5rem;
+  margin: 2rem 0;
+}
+
+.about-body {
+  font-size: 0.95rem; font-weight: 300;
+  color: var(--muted); line-height: 1.85;
+  margin-bottom: 1.2rem;
+}
+.about-body strong { color: var(--ink); font-weight: 500; }
+
+.about-credentials {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 0.8rem; margin-top: 2.5rem;
+}
+.cred-pill {
+  font-size: 0.75rem; font-weight: 500;
+  color: var(--earth);
+  background: var(--terra-pale);
+  padding: 0.5rem 0.9rem; border-radius: 2px;
+  display: flex; align-items: center; gap: 0.5rem;
+}
+.cred-pill::before { content: '→'; color: var(--terracotta); }
+
+/* ── SPEAKING ── */
+#speaking {
+  padding: 7rem 0;
+  background: var(--cream);
+}
+
+.speaking-intro {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 4rem; align-items: end;
+  margin-bottom: 4rem;
+}
+.speaking-note {
+  font-size: 0.95rem; font-weight: 300;
+  color: var(--muted); line-height: 1.7;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--light-line);
+}
+
+.keynotes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5px;
+  background: var(--light-line);
+  border: 1.5px solid var(--light-line);
+}
+
+.keynote-card {
+  background: var(--warm);
+  padding: 2.5rem 2rem;
+  transition: all 0.3s;
+  cursor: default;
+  position: relative;
+  overflow: hidden;
+}
+.keynote-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--terracotta);
+  transform: scaleX(0);
+  transition: transform 0.3s;
+  transform-origin: left;
+}
+.keynote-card:hover { background: white; }
+.keynote-card:hover::before { transform: scaleX(1); }
+
+.keynote-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem; font-weight: 300;
+  color: var(--terra-pale);
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+.keynote-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem; font-weight: 600;
+  color: var(--ink); line-height: 1.2;
+  margin-bottom: 0.8rem;
+}
+.keynote-desc {
+  font-size: 0.82rem; font-weight: 300;
+  color: var(--muted); line-height: 1.7;
+  margin-bottom: 1.2rem;
+}
+.keynote-outcomes {
+  list-style: none;
+  display: flex; flex-direction: column; gap: 0.4rem;
+}
+.keynote-outcomes li {
+  font-size: 0.75rem; font-weight: 400;
+  color: var(--sage);
+  display: flex; align-items: center; gap: 0.5rem;
+}
+.keynote-outcomes li::before {
+  content: '✦'; font-size: 0.55rem; color: var(--sage);
+}
+
+.speaking-cta {
+  margin-top: 3rem;
+  background: var(--ink);
+  padding: 3rem;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 2rem; flex-wrap: wrap;
+  border-radius: 2px;
+}
+.speaking-cta-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem; font-weight: 300; font-style: italic;
+  color: rgba(255,255,255,0.85);
+}
+.btn-light {
+  background: transparent; color: white;
+  padding: 0.9rem 2rem; border-radius: 2px;
+  font-size: 0.78rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  text-decoration: none; border: 1.5px solid rgba(255,255,255,0.4);
+  transition: all 0.25s; white-space: nowrap;
+}
+.btn-light:hover { background: white; color: var(--ink); border-color: white; }
+
+/* ── WORKSHOPS ── */
+#workshops {
+  padding: 7rem 0;
+  background: var(--warm);
+}
+
+.workshops-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.workshop-card {
+  border: 1.5px solid var(--light-line);
+  padding: 2.5rem;
+  border-radius: 2px;
+  background: white;
+  transition: all 0.3s;
+  position: relative;
+}
+.workshop-card:hover {
+  border-color: var(--terracotta);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(184,92,56,0.1);
+}
+
+.workshop-icon {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--terra-pale);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; margin-bottom: 1.2rem;
+}
+.workshop-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.25rem; font-weight: 600;
+  color: var(--ink); margin-bottom: 0.7rem;
+}
+.workshop-desc {
+  font-size: 0.82rem; font-weight: 300;
+  color: var(--muted); line-height: 1.75;
+  margin-bottom: 1.2rem;
+}
+.workshop-audiences {
+  display: flex; gap: 0.5rem; flex-wrap: wrap;
+}
+.audience-tag {
+  font-size: 0.65rem; font-weight: 500;
+  letter-spacing: 0.07em; text-transform: uppercase;
+  color: var(--earth);
+  background: var(--terra-pale);
+  padding: 0.25rem 0.7rem; border-radius: 2px;
+}
+
+/* ── TESTIMONIALS ── */
+#testimonials {
+  padding: 7rem 0;
+  background: var(--cream);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3.5rem;
+}
+
+.testimonial-card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 2px;
+  border: 1.5px solid var(--light-line);
+  position: relative;
+  transition: all 0.3s;
+}
+.testimonial-card:hover {
+  border-color: var(--terra-pale);
+  box-shadow: 0 8px 30px rgba(184,92,56,0.08);
+}
+.testimonial-card:nth-child(2) {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+  margin-top: -1.5rem;
+}
+
+.quote-mark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 4rem; font-weight: 700;
+  color: var(--terra-pale); line-height: 0.7;
+  margin-bottom: 1rem;
+  display: block;
+}
+.testimonial-card:nth-child(2) .quote-mark { color: rgba(255,255,255,0.25); }
+
+.testimonial-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.05rem; font-style: italic; font-weight: 300;
+  color: var(--ink); line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+.testimonial-card:nth-child(2) .testimonial-text { color: rgba(255,255,255,0.9); }
+
+.testimonial-author {
+  font-size: 0.75rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--terracotta);
+}
+.testimonial-card:nth-child(2) .testimonial-author { color: rgba(255,255,255,0.6); }
+.testimonial-org {
+  font-size: 0.72rem; font-weight: 300;
+  color: var(--muted); margin-top: 0.2rem;
+}
+.testimonial-card:nth-child(2) .testimonial-org { color: rgba(255,255,255,0.4); }
+
+/* ── INSIGHTS ── */
+#insights {
+  padding: 7rem 0;
+  background: var(--warm);
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.insight-card {
+  background: white;
+  border-radius: 2px;
+  overflow: hidden;
+  border: 1.5px solid var(--light-line);
+  transition: all 0.3s;
+}
+.insight-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(26,20,16,0.08);
+  border-color: var(--terra-pale);
+}
+.insight-image {
+  height: 180px;
+  background: var(--ink);
+  position: relative;
+  overflow: hidden;
+}
+.insight-card:first-child .insight-image { height: 240px; }
+.insight-image-fill {
+  position: absolute; inset: 0;
+}
+.insight-image-fill.t1 {
+  background: linear-gradient(135deg, #B85C38 0%, #7A5230 100%);
+}
+.insight-image-fill.t2 {
+  background: linear-gradient(135deg, #6B8F71 0%, #3D5E42 100%);
+}
+.insight-image-fill.t3 {
+  background: linear-gradient(135deg, #C8963C 0%, #7A5230 100%);
+}
+.insight-cat {
+  position: absolute; top: 1rem; left: 1rem;
+  font-size: 0.62rem; font-weight: 600;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  color: white; background: rgba(0,0,0,0.3);
+  padding: 0.3rem 0.8rem; border-radius: 2px;
+  backdrop-filter: blur(4px);
+}
+.insight-body { padding: 1.5rem; }
+.insight-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.15rem; font-weight: 600;
+  color: var(--ink); line-height: 1.3; margin-bottom: 0.6rem;
+}
+.insight-excerpt {
+  font-size: 0.8rem; font-weight: 300;
+  color: var(--muted); line-height: 1.7; margin-bottom: 1rem;
+}
+.insight-read {
+  font-size: 0.72rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--terracotta); text-decoration: none;
+  display: flex; align-items: center; gap: 0.4rem;
+}
+.insight-read::after { content: '→'; transition: transform 0.2s; }
+.insight-card:hover .insight-read::after { transform: translateX(4px); }
+
+/* ── CONTACT ── */
+#contact {
+  padding: 7rem 0;
+  background: var(--cream);
+}
+
+.contact-grid {
+  display: grid; grid-template-columns: 1fr 1.2fr;
+  gap: 6rem; align-items: start;
+}
+
+.contact-left {}
+.contact-intro {
+  font-size: 1rem; font-weight: 300;
+  color: var(--muted); line-height: 1.8;
+  margin: 1.5rem 0 2.5rem;
+}
+.contact-types {
+  display: flex; flex-direction: column; gap: 1rem;
+}
+.contact-type {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1.2rem 1.5rem;
+  border: 1.5px solid var(--light-line);
+  border-radius: 2px;
+  background: var(--warm);
+  transition: all 0.2s;
+}
+.contact-type:hover { border-color: var(--terracotta); }
+.ct-icon {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: var(--terra-pale);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.9rem; flex-shrink: 0;
+}
+.ct-label {
+  font-size: 0.75rem; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--earth); display: block; margin-bottom: 0.2rem;
+}
+.ct-desc {
+  font-size: 0.8rem; font-weight: 300; color: var(--muted);
+}
+
+.contact-form { display: flex; flex-direction: column; gap: 1.2rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+.form-group label {
+  font-size: 0.7rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--muted);
+}
+.form-group input, .form-group select, .form-group textarea {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.875rem; font-weight: 300;
+  color: var(--ink);
+  background: var(--warm);
+  border: 1.5px solid var(--light-line);
+  border-radius: 2px;
+  padding: 0.75rem 1rem;
+  outline: none; transition: border 0.2s;
+  resize: none;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+  border-color: var(--terracotta);
+}
+.form-submit {
+  background: var(--terracotta); color: white;
+  border: none; padding: 1rem 2rem;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.8rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  cursor: pointer; border-radius: 2px;
+  transition: all 0.25s; align-self: flex-start;
+}
+.form-submit:hover { background: var(--bark); }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--ink);
+  padding: 4rem 0 2rem;
+}
+.footer-inner {
+  max-width: 1100px; margin: 0 auto; padding: 0 2.5rem;
+}
+.footer-top {
+  display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 3rem; padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.footer-brand-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem; font-weight: 600; color: white;
+  margin-bottom: 1rem;
+}
+.footer-tagline {
+  font-size: 0.82rem; font-weight: 300;
+  color: rgba(255,255,255,0.4); line-height: 1.7;
+  font-style: italic;
+}
+.footer-col-title {
+  font-size: 0.68rem; font-weight: 600;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: rgba(255,255,255,0.3); margin-bottom: 1.2rem;
+}
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+.footer-links a {
+  font-size: 0.82rem; font-weight: 300;
+  color: rgba(255,255,255,0.5); text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--terra-light); }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 2rem; flex-wrap: wrap; gap: 1rem;
+}
+.footer-copy {
+  font-size: 0.72rem; font-weight: 300;
+  color: rgba(255,255,255,0.25); line-height: 1.6;
+}
+.footer-acknowledgement {
+  font-size: 0.72rem; font-weight: 300; font-style: italic;
+  color: rgba(255,255,255,0.25); max-width: 420px; text-align: right;
+  line-height: 1.6;
+}
+
+/* ── ANIMATIONS ── */
+.fade-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── MOBILE ── */
+@media (max-width: 900px) {
+  nav { padding: 1rem 1.5rem; }
+  .nav-links { display: none; }
+
+  #hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-left { padding: 5rem 1.5rem 3rem; }
+  .hero-right { min-height: 320px; }
+
+  .about-grid, .hopebox-grid, .contact-grid, .speaking-intro { grid-template-columns: 1fr; gap: 2.5rem; }
+  .about-accent-box { display: none; }
+  .keynotes-grid { grid-template-columns: 1fr; }
+  .workshops-grid, .testimonials-grid { grid-template-columns: 1fr; }
+  .testimonial-card:nth-child(2) { margin-top: 0; }
+  .insights-grid { grid-template-columns: 1fr; }
+  .hopebox-visual { grid-template-columns: 1fr; }
+  .hbox-card:first-child { grid-column: span 1; }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .footer-acknowledgement { text-align: left; }
+  .about-credentials { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .section-inner { padding: 0 1.5rem; }
+  .speaking-cta { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Brooke <span>Williams</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#speaking">Speaking</a></li>
+    <li><a href="#workshops">Workshops</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Book Brooke</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <div class="eyebrow-line"></div>
+      <span class="eyebrow-text">Lived Experience Speaker & Advocate</span>
+    </div>
+    <h1 class="hero-h1">
+      From Survival
+      <em>to Strength.</em>
+    </h1>
+    <p class="hero-sub">Brooke Williams is a Ngarrindjeri woman, lived experience leader, and wellbeing advocate helping organisations, communities, and individuals find hope, resilience, and meaningful change.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">Book Brooke to Speak</a>
+      <a href="#about" class="btn-outline">Work With Brooke</a>
+    </div>
+    <div class="hero-tags">
+      <span class="hero-tag">Mental Health</span>
+      <span class="hero-tag">Recovery</span>
+      <span class="hero-tag">Lived Experience</span>
+      <span class="hero-tag">Aboriginal Wellbeing</span>
+      <span class="hero-tag">Resilience</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-image-bg"></div>
+    <div class="hero-portrait-placeholder">
+      <div class="portrait-circle">
+        <span class="portrait-initials">BW</span>
+      </div>
+      <p class="portrait-note">Professional photo coming soon</p>
+    </div>
+    <div class="hero-quote">
+      <p>"Lived experience isn't a backstory. It's expertise."</p>
+      <span>— Brooke Williams</span>
+    </div>
+  </div>
+</section>
+
+<!-- CREDIBILITY BAR -->
+<div id="credibility">
+  <div class="cred-scroll">
+    <span class="cred-item">Neami Conference Speaker</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">TACSI Co-Design</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">LELAN "Care Not Treatment"</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">UMHCC Peer Worker</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">10+ Years Recovery</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">Aboriginal SEWB Worker</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">Aboriginal Trainee of the Year Nominee</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">University Speaker</span>
+    <span class="cred-dot"></span>
+    <!-- duplicate for seamless loop -->
+    <span class="cred-item">Neami Conference Speaker</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">TACSI Co-Design</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">LELAN "Care Not Treatment"</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">UMHCC Peer Worker</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">10+ Years Recovery</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">Aboriginal SEWB Worker</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">Aboriginal Trainee of the Year Nominee</span>
+    <span class="cred-dot"></span>
+    <span class="cred-item">University Speaker</span>
+    <span class="cred-dot"></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-left fade-up">
+        <div class="about-image-frame">
+          <div class="about-image-inner">
+            <p class="about-img-text">Add your professional photo here</p>
+          </div>
+        </div>
+        <div class="about-accent-box">
+          <div class="accent-num">10+</div>
+          <div class="accent-label">Years in Recovery & Advocacy</div>
+        </div>
+      </div>
+      <div class="about-right fade-up">
+        <div class="section-label">
+          <div class="line"></div>
+          <span>About Brooke</span>
+        </div>
+        <h2 class="section-h2">Turning Lived Experience<br>Into <em>Leadership.</em></h2>
+        <blockquote class="about-pull-quote">"Meeting another woman who had recovered changed everything — and became the foundation of my message."</blockquote>
+        <p class="about-body">Brooke Williams is a <strong>proud Ngarrindjeri woman</strong> based in Melbourne, with over a decade of lived experience across mental health recovery, addiction, domestic violence survival, homelessness, and chronic illness.</p>
+        <p class="about-body">Her journey began at its hardest point — a year spent housebound due to agoraphobia and panic disorder. The moment another woman showed her that <strong>recovery was possible</strong>, everything changed. That encounter became the seed of her life's mission.</p>
+        <p class="about-body">Today, Brooke works with organisations, communities, and peer workforces to create conversations that build hope, resilience, and real systemic change. Her approach is <strong>trauma-informed, recovery-oriented, and always grounded in truth.</strong></p>
+        <div class="about-credentials">
+          <div class="cred-pill">Peer Workforce Advocate</div>
+          <div class="cred-pill">Conference Speaker</div>
+          <div class="cred-pill">Co-Design Leader</div>
+          <div class="cred-pill">SEWB Practitioner</div>
+          <div class="cred-pill">Workshop Facilitator</div>
+          <div class="cred-pill">Lived Experience Consultant</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPEAKING -->
+<section id="speaking">
+  <div class="section-inner">
+    <div class="speaking-intro">
+      <div class="fade-up">
+        <div class="section-label">
+          <div class="line"></div>
+          <span>Keynote Speaking</span>
+        </div>
+        <h2 class="section-h2">Talks That Move<br><em>Rooms to Action.</em></h2>
+      </div>
+      <p class="speaking-note fade-up">Available for conferences, corporate events, universities, community organisations, government departments, and panels. Each talk is grounded in real lived experience and structured for lasting impact.</p>
+    </div>
+
+    <div class="keynotes-grid fade-up">
+      <div class="keynote-card">
+        <div class="keynote-num">01</div>
+        <div class="keynote-title">Recovery Is Possible: Finding Light When Your World Becomes Small</div>
+        <p class="keynote-desc">Brooke's signature keynote — the story of a year spent housebound, and the moment one conversation changed everything. Raw, hopeful, and deeply human.</p>
+        <ul class="keynote-outcomes">
+          <li>Understanding recovery as a non-linear journey</li>
+          <li>The transformative power of peer connection</li>
+          <li>Practical hope-building frameworks</li>
+        </ul>
+      </div>
+      <div class="keynote-card">
+        <div class="keynote-num">02</div>
+        <div class="keynote-title">From Surviving to Living: Rebuilding After Anxiety & Panic</div>
+        <p class="keynote-desc">An honest exploration of anxiety, agoraphobia, and what it takes to rebuild identity and daily life after prolonged mental health crisis.</p>
+        <ul class="keynote-outcomes">
+          <li>Reducing stigma around anxiety disorders</li>
+          <li>Practical resilience strategies</li>
+          <li>Supporting others through recovery</li>
+        </ul>
+      </div>
+      <div class="keynote-card">
+        <div class="keynote-num">03</div>
+        <div class="keynote-title">The Power of Lived Experience</div>
+        <p class="keynote-desc">A compelling case for why lived experience isn't just a nice-to-have in mental health and community services — it's expertise that transforms systems.</p>
+        <ul class="keynote-outcomes">
+          <li>Lived experience as professional currency</li>
+          <li>Building recovery-oriented cultures</li>
+          <li>Peer leadership and co-design principles</li>
+        </ul>
+      </div>
+      <div class="keynote-card">
+        <div class="keynote-num">04</div>
+        <div class="keynote-title">Turning Trauma Into Triumph</div>
+        <p class="keynote-desc">A trauma-informed keynote on identity, adversity, and the path from survival to meaningful contribution — for workplaces, women's groups, and community programs.</p>
+        <ul class="keynote-outcomes">
+          <li>Trauma-informed leadership principles</li>
+          <li>Identity reconstruction after adversity</li>
+          <li>Strengths-based wellbeing frameworks</li>
+        </ul>
+      </div>
+      <div class="keynote-card">
+        <div class="keynote-num">05</div>
+        <div class="keynote-title">Holding Hope Without Carrying Everything</div>
+        <p class="keynote-desc">For workers, carers, and peer supporters — how to hold space for others without losing yourself, and why sustainable compassion is the foundation of effective practice.</p>
+        <ul class="keynote-outcomes">
+          <li>Compassion fatigue and boundaries</li>
+          <li>Sustainable peer and support work</li>
+          <li>Self-care as professional practice</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="speaking-cta fade-up">
+      <p class="speaking-cta-text">"Let's create conversations that inspire hope and meaningful change."</p>
+      <a href="#contact" class="btn-light">Book a Speaking Inquiry</a>
+    </div>
+  </div>
+</section>
+
+<!-- WORKSHOPS -->
+<section id="workshops">
+  <div class="section-inner">
+    <div class="fade-up">
+      <div class="section-label">
+        <div class="line"></div>
+        <span>Workshops & Consulting</span>
+      </div>
+      <h2 class="section-h2">Practical, Human, <em>Transformative.</em></h2>
+    </div>
+
+    <div class="workshops-grid">
+      <div class="workshop-card fade-up">
+        <div class="workshop-icon">🌿</div>
+        <div class="workshop-title">Recovery Is Possible</div>
+        <p class="workshop-desc">An interactive workshop exploring recovery as a lived, non-linear journey. Combines storytelling, reflection, and practical tools for building hope after adversity.</p>
+        <div class="workshop-audiences">
+          <span class="audience-tag">Mental Health Orgs</span>
+          <span class="audience-tag">Community Groups</span>
+          <span class="audience-tag">Universities</span>
+        </div>
+      </div>
+      <div class="workshop-card fade-up">
+        <div class="workshop-icon">🧠</div>
+        <div class="workshop-title">Understanding Panic, Agoraphobia & Recovery</div>
+        <p class="workshop-desc">A psychoeducational and experiential workshop demystifying panic disorder and agoraphobia, with lived experience perspectives and recovery-focused conversations.</p>
+        <div class="workshop-audiences">
+          <span class="audience-tag">Healthcare Providers</span>
+          <span class="audience-tag">Schools</span>
+          <span class="audience-tag">Peer Workers</span>
+        </div>
+      </div>
+      <div class="workshop-card fade-up">
+        <div class="workshop-icon">💪</div>
+        <div class="workshop-title">Resilience & Self-Worth After Trauma</div>
+        <p class="workshop-desc">A strengths-based workshop for people who have experienced adversity. Focuses on identity, self-worth, and rebuilding a life with purpose and agency.</p>
+        <div class="workshop-audiences">
+          <span class="audience-tag">Women's Groups</span>
+          <span class="audience-tag">DV Services</span>
+          <span class="audience-tag">Recovery Programs</span>
+        </div>
+      </div>
+      <div class="workshop-card fade-up">
+        <div class="workshop-icon">🤝</div>
+        <div class="workshop-title">Lived Experience Leadership</div>
+        <p class="workshop-desc">For peer workers and lived experience advocates — how to lead from your story, set sustainable boundaries, and build credibility in professional settings.</p>
+        <div class="workshop-audiences">
+          <span class="audience-tag">Peer Workforces</span>
+          <span class="audience-tag">NFP Orgs</span>
+          <span class="audience-tag">Government</span>
+        </div>
+      </div>
+      <div class="workshop-card fade-up">
+        <div class="workshop-icon">🌀</div>
+        <div class="workshop-title">Peer Work, Boundaries & Emotional Load</div>
+        <p class="workshop-desc">Sustainable peer practice — exploring the unique emotional demands of peer work and building healthy boundaries that protect both worker and client.</p>
+        <div class="workshop-audiences">
+          <span class="audience-tag">Peer Workers</span>
+          <span class="audience-tag">Supervisors</span>
+          <span class="audience-tag">Team Leaders</span>
+        </div>
+      </div>
+      <div class="workshop-card fade-up">
+        <div class="workshop-icon">☀️</div>
+        <div class="workshop-title">Aboriginal Social & Emotional Wellbeing</div>
+        <p class="workshop-desc">Culturally grounded conversations on Aboriginal wellbeing, identity, and healing — for organisations seeking to deepen their understanding and cultural responsiveness.</p>
+        <div class="workshop-audiences">
+          <span class="audience-tag">Aboriginal Orgs</span>
+          <span class="audience-tag">Government</span>
+          <span class="audience-tag">Corporate</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-inner">
+    <div class="fade-up">
+      <div class="section-label">
+        <div class="line"></div>
+        <span>What People Say</span>
+      </div>
+      <h2 class="section-h2">Words From the <em>Room.</em></h2>
+    </div>
+    <div class="testimonials-grid fade-up">
+      <div class="testimonial-card">
+        <span class="quote-mark">"</span>
+        <p class="testimonial-text">Brooke has a rare gift — she speaks truth without flinching, and somehow makes every person in the room feel seen. Our team left that session genuinely changed.</p>
+        <div class="testimonial-author">Head of Wellbeing</div>
+        <div class="testimonial-org">Community Mental Health Organisation</div>
+      </div>
+      <div class="testimonial-card">
+        <span class="quote-mark">"</span>
+        <p class="testimonial-text">One of the most powerful presentations we've hosted. Brooke's story is extraordinary, but it's her ability to turn that into practical, hopeful insight that sets her apart.</p>
+        <div class="testimonial-author">Conference Director</div>
+        <div class="testimonial-org">National Mental Health Conference</div>
+      </div>
+      <div class="testimonial-card">
+        <span class="quote-mark">"</span>
+        <p class="testimonial-text">The workshop created space for conversations our team had never had before. Trauma-informed, real, and deeply respectful. We'll be booking Brooke again.</p>
+        <div class="testimonial-author">Learning & Development Lead</div>
+        <div class="testimonial-org">University Wellbeing Program</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHTS -->
+<section id="insights">
+  <div class="section-inner">
+    <div class="fade-up">
+      <div class="section-label">
+        <div class="line"></div>
+        <span>Insights & Reflections</span>
+      </div>
+      <h2 class="section-h2">Thoughts on Recovery,<br><em>Hope & Advocacy.</em></h2>
+    </div>
+    <div class="insights-grid fade-up">
+      <div class="insight-card">
+        <div class="insight-image">
+          <div class="insight-image-fill t1"></div>
+          <span class="insight-cat">Recovery</span>
+        </div>
+        <div class="insight-body">
+          <h3 class="insight-title">Why Recovery Isn't a Destination — It's a Practice</h3>
+          <p class="insight-excerpt">The moment I stopped waiting to "arrive" at recovery and started living within it was the moment everything shifted. Here's what that actually looked like.</p>
+          <a href="#" class="insight-read">Read more</a>
+        </div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-image">
+          <div class="insight-image-fill t2"></div>
+          <span class="insight-cat">Peer Work</span>
+        </div>
+        <div class="insight-body">
+          <h3 class="insight-title">What Organisations Still Get Wrong About Lived Experience</h3>
+          <p class="insight-excerpt">Tokenism isn't inclusion. Here's what genuine lived experience leadership actually looks like — and why it matters.</p>
+          <a href="#" class="insight-read">Read more</a>
+        </div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-image">
+          <div class="insight-image-fill t3"></div>
+          <span class="insight-cat">Aboriginal Wellbeing</span>
+        </div>
+        <div class="insight-body">
+          <h3 class="insight-title">Holding Two Worlds: Identity, Culture & Healing</h3>
+          <p class="insight-excerpt">Being a Ngarrindjeri woman navigating mainstream mental health systems — what I've learned about identity, belonging, and finding your own way home.</p>
+          <a href="#" class="insight-read">Read more</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="fade-up">
+        <div class="section-label">
+          <div class="line"></div>
+          <span>Get In Touch</span>
+        </div>
+        <h2 class="section-h2">Let's Create<br><em>Conversations.</em></h2>
+        <p class="contact-intro">Whether you're looking for a keynote speaker, workshop facilitator, or consultant — Brooke would love to hear from you.</p>
+        <div class="contact-types">
+          <div class="contact-type">
+            <div class="ct-icon">🎤</div>
+            <div>
+              <span class="ct-label">Speaking Bookings</span>
+              <span class="ct-desc">Conferences, universities, corporate events, panels</span>
+            </div>
+          </div>
+          <div class="contact-type">
+            <div class="ct-icon">🧩</div>
+            <div>
+              <span class="ct-label">Workshop Inquiries</span>
+              <span class="ct-desc">Team training, community programs, professional development</span>
+            </div>
+          </div>
+          <div class="contact-type">
+            <div class="ct-icon">💼</div>
+            <div>
+              <span class="ct-label">Consulting & Co-Design</span>
+              <span class="ct-desc">Lived experience consulting, co-design, consumer engagement</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up">
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="Sarah" />
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Chen" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="sarah@organisation.com.au" />
+          </div>
+          <div class="form-group">
+            <label>Organisation</label>
+            <input type="text" placeholder="Your organisation" />
+          </div>
+          <div class="form-group">
+            <label>Inquiry Type</label>
+            <select>
+              <option value="">Select one...</option>
+              <option>Speaking Booking</option>
+              <option>Workshop Inquiry</option>
+              <option>Consulting / Co-Design</option>
+              <option>General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Tell Brooke About Your Inquiry</label>
+            <textarea rows="4" placeholder="Event details, dates, what you're looking for..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send Inquiry</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-name">Brooke Williams</div>
+        <p class="footer-tagline">"Lived experience isn't a backstory.<br>It's expertise."</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigate</div>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#speaking">Speaking</a></li>
+          <li><a href="#workshops">Workshops</a></li>
+          <li><a href="#insights">Insights</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#contact">Keynote Speaking</a></li>
+          <li><a href="#contact">Workshop Facilitation</a></li>
+          <li><a href="#contact">Lived Experience Consulting</a></li>
+          <li><a href="#contact">Co-Design</a></li>
+          <li><a href="#contact">Corporate Wellbeing</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Connect</div>
+        <ul class="footer-links">
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#contact">Book Brooke</a></li>
+          <li><a href="#">Media Kit</a></li>
+          <li><a href="https://form.typeform.com/to/tLi3qyBG">Free Workshop</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Brooke Williams Consulting & Speaking. Melbourne, Australia.</p>
+      <p class="footer-acknowledgement">Brooke acknowledges the Traditional Custodians of the lands on which she lives and works, and pays respect to Elders past, present, and emerging.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Intersection Observer for fade-up animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => {
+        entry.target.classList.add('visible');
+      }, 100);
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+// Stagger children in grids
+document.querySelectorAll('.keynotes-grid, .workshops-grid, .testimonials-grid, .insights-grid').forEach(grid => {
+  grid.querySelectorAll('.keynote-card, .workshop-card, .testimonial-card, .insight-card').forEach((card, i) => {
+    card.style.transitionDelay = (i * 0.08) + 's';
+  });
+});
+
+// Nav scroll effect
+window.addEventListener('scroll', () => {
+  const nav = document.querySelector('nav');
+  if (window.scrollY > 60) {
+    nav.style.boxShadow = '0 2px 20px rgba(26,20,16,0.08)';
+  } else {
+    nav.style.boxShadow = 'none';
+  }
+});
+
+// Form submit
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('.form-submit');
+  btn.textContent = 'Sent! Brooke will be in touch ✓';
+  btn.style.background = '#6B8F71';
+  setTimeout(() => {
+    btn.textContent = 'Send Inquiry';
+    btn.style.background = '';
+    e.target.reset();
+  }, 4000);
+}
+
+// Smooth scroll for nav links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+});
+</script>
+</body>
+</html>
